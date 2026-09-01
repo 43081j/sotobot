@@ -59,7 +59,7 @@
     "vitest": "^4.1.9"
   },
   "dependencies": {
-    "@octokit/app": "^16.1.2",
+    "@octokit/app": "^16.1.4",
     "@octokit/core": "^7.0.6",
     "@octokit/webhooks": "^14.2.0"
   }
